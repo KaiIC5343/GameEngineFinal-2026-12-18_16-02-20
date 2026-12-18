@@ -8,4 +8,5 @@ I used the factory design pattern for enemy spawning. I created abstract parent 
 Observer:\
 I attempted to implement observer pattern with a health UI where the observer pattern would listen for a player health update from the player controller before running the function to update the ui but this was not completed in time. This was to prevent the UI from running it's update function when it was not necessary\
 Dirty Flag.\
-I implemented dirty flag on the score ui so that the score ui would not run the update command if the score had not actually changed.
+I implemented dirty flag on the score ui so that the score ui would not run the update command if the score had not actually changed.\
+The base player movement was taken from https://www.kodeco.com/21535339-unity-tutorial-how-to-make-a-game-like-space-invaders/page/4
