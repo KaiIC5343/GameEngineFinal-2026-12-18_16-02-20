@@ -1,16 +1,7 @@
 using UnityEngine;
 
-public class EnemySpawner : MonoBehaviour
+public abstract class EnemySpawner : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    public abstract Enemy SpawnEnemy(Vector3 position);
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
 }

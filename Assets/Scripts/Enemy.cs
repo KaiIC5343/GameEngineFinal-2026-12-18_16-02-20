@@ -1,16 +1,21 @@
 using UnityEngine;
 
-public class Enemy : MonoBehaviour
+public abstract class Enemy : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    [SerializeField] protected int health = 3;
+    [SerializeField] protected float speed = 2f;
+    public abstract void Attack();
 
-    // Update is called once per frame
-    void Update()
+    public virtual void TakeDamage(int damage)
     {
-        
+        health -= damage;
+        if (health < 0)
+        {
+            Die();
+        }
+    }
+    public virtual void Die()
+    {
+        Destroy(gameObject); //fix to object pooling
     }
 }
