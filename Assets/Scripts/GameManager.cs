@@ -4,7 +4,7 @@ using UnityEngine.SocialPlatforms.Impl;
 public class GameManager : MonoBehaviour
 {
     public static GameManager Instance { get; private set; }
-    public int Score { get; private set; }
+  
     [SerializeField] private EnemySpawner spawner;
     
 
@@ -17,11 +17,7 @@ public class GameManager : MonoBehaviour
         }
         Instance = this;
     }
-    private void Start()
-    {
-        Score = 0;
-       
-    }
+  
 
     
     
@@ -33,16 +29,8 @@ public class GameManager : MonoBehaviour
         Debug.Log("Spawned: " + enemy.name);
     }
 
-    public void AddScore(int amount)
-    {
-        Score += amount;
-    }
+    
 
    
 }
 
-
-
-//GameManager.Instance.SpawnEnemy(Transform.position);
-//GameManager.Instance.AddScore(100);
-//GameManager.Instance.PlayerDamage;
