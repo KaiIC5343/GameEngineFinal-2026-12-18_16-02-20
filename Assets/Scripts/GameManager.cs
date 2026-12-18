@@ -5,8 +5,8 @@ public class GameManager : MonoBehaviour
 {
     public static GameManager Instance { get; private set; }
     public int Score { get; private set; }
-        public int PlayerLives { get; private set; }
     [SerializeField] private EnemySpawner spawner;
+    
 
     private void Awake()
     {
@@ -20,8 +20,13 @@ public class GameManager : MonoBehaviour
     private void Start()
     {
         Score = 0;
-        PlayerLives = 3;
+       
     }
+
+    
+    
+
+
     public void SpawnEnemy(Vector3 position)
     {
         Enemy enemy = spawner.SpawnEnemy(position);
@@ -33,14 +38,7 @@ public class GameManager : MonoBehaviour
         Score += amount;
     }
 
-    public void PlayerDamage()
-    {
-        PlayerLives--;
-        if (PlayerLives <= 0)
-        {
-            //state to dead
-        }
-    }
+   
 }
 
 
