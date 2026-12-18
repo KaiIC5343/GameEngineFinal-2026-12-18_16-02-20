@@ -24,8 +24,8 @@ public class GameManager : MonoBehaviour
     }
     public void SpawnEnemy(Vector3 position)
     {
-       // Enemy enemy = EnemySpawner.SpawnEnemy(position);
-        //Debug.Log("Spawned: " + enemy.name);
+        Enemy enemy = spawner.SpawnEnemy(position);
+        Debug.Log("Spawned: " + enemy.name);
     }
 
     public void AddScore(int amount)
